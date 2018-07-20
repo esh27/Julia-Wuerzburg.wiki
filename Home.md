@@ -15,7 +15,7 @@ The log-in "Domain" is "julia."
 
 1. Set up an ssh key pair with your local machine.
 2. Launch an instance with this key pair selected.
-3. Assign a floating IP to the instance (the top of "Actions").
+3. Assign a floating IP to the instance (under "Actions").
 4. Log in to the machine using `ssh -i <key_name> <username>@<instance_floating_ip>`.
 
 ## Storage:
