@@ -45,7 +45,7 @@ For a serial or "embarrassingly parallel" job:
 ./embParrScript.sh <arguments>
 ```
 
-This will set up one node (N) with 32 cores (ntasks-per-node * cpus-per-task), which is in the category "xxl" for Julia, and allow the job to run for 24 hours at the most. The source (export) will be the default Debian installation ("Ubuntu" is an alternative option), and the working directory (workdir) is set so that the executable and input files can be found (`/home/<user>` is currently the default workdir.) Output files will be placed in the working directory as well. The executable will be able to make use of all the cores requested in the node.
+This will set up one node (N) with 32 cores (ntasks-per-node * cpus-per-task), which is in the category "xxl" for Julia, and allow the job to run for 24 hours at the most. The source (export) will be the default Debian installation ("Ubuntu" is an alternative option), and the working directory (workdir) is set so that the executable and input files can be found (`/home/<user>` is currently the default working directory.) Output files will be placed in the working directory as well. The executable will be able to make use of all the cores requested in the node.
 
 ## Cluster Info from the Login Node
 To get information on the nodes available use `sinfo`.
