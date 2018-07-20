@@ -20,10 +20,12 @@ The log-in "Domain" is "julia."
 ## Storage:
 To transfer files, use the domain julia-storage.uni-wuerzburg.de
 
-(e.g. ssh username@julia-storage.uni-wuerzburg.de).
+(e.g. `ssh username@julia-storage.uni-wuerzburg.de`).
 
 ## Job submission:
-To submit jobs via SLURM, use ssh username@julia.uni-wuerzburg.de
+To submit jobs via SLURM, use `ssh username@julia.uni-wuerzburg.de`
+
+There is currently not an interactive session option (or compilers available). Use the OpenStack for testing and compilation.
 
 ## Sample Job Script
 For a serial or "embarrassingly parallel" job:
@@ -43,3 +45,12 @@ For a serial or "embarrassingly parallel" job:
 ```
 
 This will set up one node (N) with 16 cores (ntasks-per-node * cpus-per-task), which is in the category "xxl" for Julia, and allow the job to run for 24 hours at the most. The source (export) will be the default Debian installation ("Ubuntu" is an alternative option), and the working directory (workdir) is set so that the executable and input files can be found. Output files will be placed in the working directory as well. The script.sh will be able to make use of all the cores requested in the node.
+
+## Cluster Info from the Login Node
+To get information on the nodes available use `sinfo`.
+
+To get the specifications for a specific node on the sinfo list use `scontrol show node <nodename>`.
+
+To check on jobs you've submitted use `squeue`.
+
+To cancel a job use `scancel <JobID>`.
