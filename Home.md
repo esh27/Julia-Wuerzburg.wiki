@@ -6,9 +6,10 @@ https://www.rz.uni-wuerzburg.de/dienste/rzserver/high-performance-computing/
 
 ## Open Stack:
 To check out a machine, compile code, and test performance, go to:
-https://julia.rz.uni-wuersburg.de
 
-Domain is "julia."
+https://julia.rz.uni-wuerzburg.de
+
+The log-in domain is "julia."
 
 ## Storage:
 To transfer files, use the domain julia-storage.uni-wuerzburg.de (e.g. ssh <username>@julia-storage.uni-wuerzburg.de).
