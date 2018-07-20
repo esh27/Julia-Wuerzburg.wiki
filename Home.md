@@ -24,3 +24,20 @@ To transfer files, use the domain julia-storage.uni-wuerzburg.de
 
 ## Job submission:
 To submit jobs via SLURM, use ssh username@julia.uni-wuerzburg.de
+
+## Sample Job Script
+For a serial or "embarrassingly parallel" job:
+
+`#!/bin/bash
+
+#SBATCH -J EmbParrJob
+#SBATCH -N 1
+#SBATCH -t 24:00:00
+#SBATCH --ntasks-per-node 16
+#SBATCH --cpus-per-task 1
+#SBATCH --export Debian
+#SBATCH --workdir /home/<user>/<launch_directory>
+
+./script.sh <arguments>`
+
+This will set up one node (N) with 16 cores (ntasks-per-node * cpus-per-task), which is in the category "xxl" for Julia, and allow the job to run for 24 hours at the most. The source (export) will be the default Debian installation ("Ubuntu" is an alternative option), and the working directory (workdir) is set so that the executable and input files can be found. Output files will be placed in the working directory as well.
