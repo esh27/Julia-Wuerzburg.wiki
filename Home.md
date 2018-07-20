@@ -1,4 +1,5 @@
 # Welcome to an informal and unofficial Julia wiki!
+Feel free to contribute anything new you discover or update anything that no longer applies/is deprecated.
 
 ## Official:
 Get a Julia account and official information at:
