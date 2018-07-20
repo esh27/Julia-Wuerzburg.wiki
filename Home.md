@@ -13,7 +13,9 @@ https://julia.rz.uni-wuerzburg.de
 The log-in "Domain" is "julia."
 
 ## Storage:
-To transfer files, use the domain julia-storage.uni-wuerzburg.de (e.g. ssh <username>@julia-storage.uni-wuerzburg.de).
+To transfer files, use the domain julia-storage.uni-wuerzburg.de
+
+(e.g. ssh username@julia-storage.uni-wuerzburg.de).
 
 ## Job submission:
 To submit jobs via SLURM, use ssh <username>@julia.uni-wuerzburg.de
